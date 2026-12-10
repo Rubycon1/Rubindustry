@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Rubindustry</title>
+<meta name="description" content="Postav továrnu, zásobuj věže a ubraň jádro před vlnami nepřátel.">
+<meta name="theme-color" content="#12111a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud" hidden>
+  <span class="res"><i class="cu"></i><b id="cu">0</b></span>
+  <span class="res"><i class="pb"></i><b id="pb">0</b></span>
+  <button id="wv">Vlna</button>
+  <span class="res"><i class="hp"></i><b id="hp">100%</b></span>
+</div>
+<nav id="bar" hidden></nav>
+<main id="menu" class="overlay">
+  <h1><b>❮</b>RUBINDUSTRY<b>❯</b></h1>
+  <p id="msg">Těž měď a olovo vrtáky, veď je pásy do jádra a do věží. Brání jádro před vlnami nepřátel.</p>
+  <p class="keys">Tah prstem nebo myší staví pásy. Klávesy: 1–5 nástroje, R otočení.</p>
+  <button id="play">Začít</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

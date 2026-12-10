@@ -1,0 +1,32 @@
+:root{--bg:#12111a;--panel:#232536;--edge:#0c0b12;--orange:#f4a23b;--text:#eceff7;--cu:#e0914f;--pb:#9b8fe0;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--text);
+  font-family:"Lucida Console","Courier New",monospace;font-weight:700;touch-action:none;user-select:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+#hud{position:fixed;left:0;right:0;top:0;display:flex;gap:8px;justify-content:space-between;align-items:center;
+  padding:calc(env(safe-area-inset-top,0px) + 6px) 8px 0;font-size:1rem;pointer-events:none}
+#hud[hidden],#bar[hidden]{display:none}
+.res,#wv{background:var(--panel);border:3px solid var(--edge);padding:5px 9px;display:flex;align-items:center;gap:6px}
+.res i{width:12px;height:12px;display:block}
+.cu{background:var(--cu)}.pb{background:var(--pb)}.hp{background:#e05555}
+#wv{font:inherit;color:var(--orange);pointer-events:auto;cursor:pointer}
+#bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:6px;justify-content:center;
+  padding:8px 8px calc(env(safe-area-inset-bottom,0px) + 8px)}
+#bar button{font:inherit;font-size:.8rem;color:var(--text);background:var(--panel);border:3px solid var(--edge);
+  padding:7px 6px;min-width:58px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;touch-action:manipulation}
+#bar button i{width:18px;height:18px;display:block;border:2px solid var(--edge)}
+#bar button small{font-size:.65rem;opacity:.7;min-height:.8em}
+#bar button.sel{border-color:var(--orange)}
+#bar button:focus-visible{outline:2px solid var(--orange)}
+.overlay{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:16px;padding:24px;text-align:center;background:rgba(18,17,26,.78)}
+.overlay[hidden]{display:none}
+h1{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(2rem,8.5vw,4.2rem);line-height:1;letter-spacing:.02em;
+  color:#fff;text-shadow:0 4px 0 #000,3px 3px 0 #000,-3px 3px 0 #000}
+h1 b{color:var(--orange);margin:0 .15em}
+.overlay p{max-width:36ch;line-height:1.5;font-size:1rem}
+.keys{opacity:.6;font-size:.85rem!important}
+#play{font:inherit;font-size:1.2rem;padding:12px 40px;color:#1a1208;background:var(--orange);
+  border:3px solid var(--edge);box-shadow:0 5px 0 #a8661b;cursor:pointer;touch-action:manipulation}
+#play:active{transform:translateY(4px);box-shadow:0 1px 0 #a8661b}
+#play:focus-visible{outline:3px solid #fff;outline-offset:3px}
