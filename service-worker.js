@@ -1,4 +1,4 @@
-const CACHE = 'rubindustry-v2';
+const CACHE = 'rubindustry-v3';
 const FILES = ['./', './index.html', './style.css', './script.js', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
